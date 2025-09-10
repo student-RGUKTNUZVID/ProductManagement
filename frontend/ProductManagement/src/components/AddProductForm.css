@@ -1,0 +1,107 @@
+.product-form {
+    background: #ffffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    max-width: 350px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.product-form h2 {
+    margin-bottom: 8px;
+    color: #007bff;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.product-form label {
+    font-weight: 500;
+    margin-top: 4px;
+    margin-bottom: 2px;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.product-form input,
+.product-form textarea {
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 0.9rem;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.product-form input:focus,
+.product-form textarea:focus {
+    border: 1.5px solid #28a745;
+    box-shadow: 0 0 5px rgba(40, 167, 69, 0.3);
+}
+
+.product-form textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+.form-error {
+    color: red;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.form-actions button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+
+.form-actions button[type="button"] {
+    background: #ccc;
+    color: #333;
+}
+
+.form-actions button[type="button"]:hover {
+    background: #b3b3b3;
+}
+
+.form-actions .btn.primary {
+    background: #007bff;
+    color: #fff;
+}
+
+.form-actions .btn.primary:hover {
+    background: #005bb5;
+}
+
+
+@media (max-width: 480px) {
+    .product-form {
+        padding: 8px 15px;
+        margin: 15px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+}
