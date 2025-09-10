@@ -1,4 +1,8 @@
 import React, { useEffect, useState } from "react";
+import { ToastContainer } from "react-toastify";
+import { toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ProductList from "./components/ProductList";
@@ -41,8 +45,9 @@ export default function App() {
     if (!confirmDelete) return; // exit if user cancels
   
     try {
-      await deleteProduct(id); // call backend API
-      setProducts((prev) => prev.filter((p) => p._id !== id)); // remove from state
+      await deleteProduct(id);
+      setProducts((prev) => prev.filter((p) => p._id !== id)); 
+      toast.success("Product Deleted Successfully");
     } catch (error) {
       console.error("Failed to delete product:", error);
       alert("Failed to delete product. Please try again.");
@@ -100,6 +105,7 @@ export default function App() {
         )}
       </div>
       <Footer />
+      <ToastContainer position="top-right" autoClose={3000} />
     </>
   );
 }

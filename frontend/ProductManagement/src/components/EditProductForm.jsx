@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { toast } from "react-toastify";
 import "./AddProductForm.css"; 
 
 export default function EditProductForm({ initial, onSave, onCancel }) {
@@ -19,6 +20,7 @@ export default function EditProductForm({ initial, onSave, onCancel }) {
       description,
       category,
     });
+    toast.success("Product updated successfully")
 
     setError("");
   };

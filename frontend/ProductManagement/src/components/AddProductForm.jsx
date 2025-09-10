@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { toast } from "react-toastify";
 import "./AddProductForm.css";
 
 export default function AddProductForm({ onAdd, onCancel }) {
@@ -19,6 +20,7 @@ export default function AddProductForm({ onAdd, onCancel }) {
       description,
       category,
     });
+    toast.success("Product Added Successfully");
     setName("");
     setPrice("");
     setDescription("");

@@ -1,4 +1,5 @@
 import React from "react";
+import { FaEdit, FaTrash } from "react-icons/fa";
 import "./ProductCard.css";
 
 export default function ProductCard({ product, onDelete, onEdit }){
@@ -15,10 +16,12 @@ export default function ProductCard({ product, onDelete, onEdit }){
 
       <div className="card-actions">
         <button className="edit-btn" onClick={() => onEdit(product)}>
-          Edit
+            <FaEdit className="icon" />
+            <span className="btn-text">Edit</span>
         </button>
         <button className="delete-btn" onClick={() => onDelete(product._id)}>
-          Delete
+            <FaTrash className="icon" />
+            <span className="btn-text">Delete</span>
         </button>
       </div>
     </div>

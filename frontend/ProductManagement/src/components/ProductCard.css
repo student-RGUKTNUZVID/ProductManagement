@@ -7,20 +7,20 @@
     border-radius: 18px;
     padding: 18px;
     background: #ffffff;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); /* flat soft shadow */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); 
     transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
 }
   
 .product-card:hover {
     transform: translateY(-4px);
-    background: #ffffff; /* no glossy gradient */
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); /* simple hover shadow */
+    background: #ffffff; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
   
 .product-card.selected {
     border: 2px solid #0ea5e9;
     background: #f0f9ff;
-    box-shadow: 0 6px 16px rgba(14, 165, 233, 0.2); /* soft colored shadow */
+    box-shadow: 0 6px 16px rgba(14, 165, 233, 0.2); 
 }
   
 .card-header {
@@ -86,5 +86,27 @@
 }
 .card-actions .delete-btn:hover {
     background: #b91c1c;
+}
+
+.card-actions button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px; 
+}
+
+  
+.card-actions .icon {
+    font-size: 1rem;
+}
+  
+.card-actions .btn-text {
+    display: inline;
+}
+  
+@media (max-width: 500px) {
+    .card-actions .btn-text {
+      display: none;
+    }
 }
   
